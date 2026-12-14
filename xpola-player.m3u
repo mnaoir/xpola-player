@@ -4,3 +4,6 @@ https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
 https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
 #EXTINF:-1 group-title="Youtube" tvg-logo="nttps://i.postimg.cc/GpfDRKPn/c4.jpg", Live
 https://www.youtube.com/live/NPcNdUZML44?si=1Cih0Cg3ykwuE48V
+#EXTINF:-1 group-title="M3U IPTV" tvg-logo="nttps://i.postimg.cc/GpfDRKPn/c4.jpg", M3U IPTV
+#EXTVLCOPT:http-player-type=m3u
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
