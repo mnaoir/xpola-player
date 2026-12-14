@@ -12,3 +12,5 @@ https://www.youtube.com/live/arwQy7pEZNo?si=Zjfqcsq61l8xMdpw
 https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Ora News" tvg-logo="https://i.imgur.com/ILZY5bJ.png" tvg-id="OraNews.al" tvg-country="AL" group-title="Albania",Ora News
 https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:-1 group-title="Mgh" tvg-logo="https://al24news.dz/en/home-english/", AL24 News
+https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
