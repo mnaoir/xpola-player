@@ -1,3 +1,4 @@
 #EXTINF:-1 group-title="mgh.tv" tvg-logo="https://i.postimg.cc/GpfDRKPn/c4.jpg", mgh.tv
 https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
-
+#EXTINF:-1 group-title="tv.mgh" tvg-logo="https://i.imgur.com/507piHp.png", mnaoir
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
