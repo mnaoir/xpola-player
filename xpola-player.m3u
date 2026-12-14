@@ -22,3 +22,5 @@ https://136044159.r.cdnsun.net/storychannel.m3u8
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 group-title="Mgh" tvg-logo="https://commons.wikimedia.org/wiki/File:Rockilibgg.png", Al Alam Al Yawm
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
+#EXTINF:-1 group-title="Mgh" tvg-logo="https://commons.wikimedia.org/wiki/File:Rockilibgg.png", Al Ekhbariya
+https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
