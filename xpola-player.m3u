@@ -28,3 +28,5 @@ http://45.63.116.205/hls4/stream1.m3u8
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
 #EXTINF:-1 group-title="KTV 1 mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", KTV 1
 https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/a/tv-taWPsOr", KTV 2
+https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
