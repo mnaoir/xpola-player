@@ -26,3 +26,5 @@ http://45.63.116.205/hls2/stream1.m3u8
 http://45.63.116.205/hls4/stream1.m3u8
 #EXTINF:-1 group-title="Ch4Teen Docume mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", Ch4Teen Docume
 https://ch14.tv/live/ch4teendoc/playlist.m3u8
+#EXTINF:-1 group-title="KTV 1 mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", KTV 1
+https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8
