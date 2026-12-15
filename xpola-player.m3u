@@ -120,3 +120,5 @@ https://hls.dabangasudan.org/hls/stream.m3u8
 http://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1, Althania
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+#EXTINF:-1, Prime
+https://cdn.bestream.io/prime/prime.m3u8
