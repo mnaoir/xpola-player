@@ -16,3 +16,5 @@ https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
 #EXTINF:-1 group-title="BFM Business mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", BFM Business
 https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8?bpkio_sessionid=10d0f159c50-ccde7d9f-822e-4147-bd0c-a72a8b913fc0&bpkio_serviceid=7de32147a4f1055b7de133c00ff64f92&category=all
+#EXTINF:-1 group-title="Shams TV mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", Shams TV
+https://stream.shams.tv/hls/stream.m3u8
