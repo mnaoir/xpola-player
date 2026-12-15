@@ -28,3 +28,5 @@ https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 https://www.elahmad.ru/tv/algeria_live.php?id=entv_algerie
 #EXTINF:-1 group-title="Mgh", Anwr
 https://www.elahmad.ru/tv/algeria_live.php?id=algerie
+
+<iframe width="560" height="315" src="https://www.elahmad.ru/tv/algeria_live.php?id=entv_algerie" style="border:none;" allowfullscreen allow="autoplay; fullscreen; picture-in-picture; xr-spatial-tracking; encrypted-media"></iframe>
