@@ -133,18 +133,3 @@ https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1, Yemen Today TV
 https://video.yementdy.tv/hls/yementoday.m3u8
 
-
-dotnet run --project StreamToM3U -- --streamlink --url "https://www.youtube.com/live/AGkp2AL8e7o?si=jZL7xDBFXjuGO3R2"
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iWJxDUm.png", Youtube
-https://www.youtube.com/live/o-h8ekibCBM?si=SXvz5gwOwJdF2tgu
-#EXTINF:-1, Menouer
-https://www.youtube.com/live/bNyUyrR0PHo?si=u_j8M7g0udiAyiQn
-#EXTINF:-1, 333334556
-https://www.youtube.com/live/AGkp2AL8e7o?si=jZL7xDBFXjuGO3R2
-
-
-paths:
-  home_beach:
-    runOnDemand: >
-      bash -c 'ffmpeg -re -i "$(/usr/bin/yt-dlp -g --no-warnings https://www.youtube.com/live/hZImb_y2T10?si=gEeEogGSvhrp_0UH)" -c:v libx264 -preset veryfast -tune zerolatency -rtsp_transport tcp -f rtsp rtsp://localhost:8554/home_beach'
-    runOnDemandRestart: yes
