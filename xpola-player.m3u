@@ -135,3 +135,5 @@ https://video.yementdy.tv/hls/yementoday.m3u8
 
 
 dotnet run --project StreamToM3U -- --streamlink --url "https://youtube.com/@a7tvlive/live"
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iWJxDUm.png", Youtube
+https://www.youtube.com/live/o-h8ekibCBM?si=SXvz5gwOwJdF2tgu
