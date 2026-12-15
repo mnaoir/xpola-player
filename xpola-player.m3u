@@ -32,3 +32,5 @@ https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8
 https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
 #EXTINF:-1 group-title="KTV Ethraa mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", KTV Ethraa
 https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rzRs0ed.png", Qudsuna TV
+https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
