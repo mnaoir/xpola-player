@@ -4,3 +4,5 @@
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 group-title="Mgh" tvg-logo="https://i.imgur.com/VEb631f.png", ALGERIE 2 Meghila
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Mgh" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg", Aghapy TV
+https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
