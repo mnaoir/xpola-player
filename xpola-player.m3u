@@ -36,3 +36,5 @@ https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 #EXTINF:-1 group-title="Mgh 1" tvg-logo="https://i.imgur.com/iEKtdYH.png", Rajeen TV
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iEKtdYH.png", Araby TV
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
