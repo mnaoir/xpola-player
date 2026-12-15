@@ -38,3 +38,5 @@ https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iEKtdYH.png", Araby TV
 https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
+#EXTINF:-1 group-title="Araby TV m" tvg-logo="https://i.imgur.com/iEKtdYH.png", Araby TV
+https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
