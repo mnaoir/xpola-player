@@ -24,3 +24,5 @@ https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
 http://45.63.116.205/hls2/stream1.m3u8
 #EXTINF:-1 group-title="Waar TV mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", Radio Yaqeen Jor
 http://45.63.116.205/hls4/stream1.m3u8
+#EXTINF:-1 group-title="Ch4Teen Docume mgh" tvg-logo="https://imgur.com/a/tv-taWPsOr", Ch4Teen Docume
+https://ch14.tv/live/ch4teendoc/playlist.m3u8
