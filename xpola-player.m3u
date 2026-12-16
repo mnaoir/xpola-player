@@ -210,3 +210,5 @@ https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1, Star Movies Middl
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1, Star World Middle...
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
