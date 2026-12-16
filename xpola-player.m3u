@@ -138,3 +138,5 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR
 #EXTINF:-1, Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8
+#EXTINF:-1, Mosaique FM
+https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
