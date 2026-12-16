@@ -152,3 +152,5 @@ http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1, Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1, Power TV
+https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
