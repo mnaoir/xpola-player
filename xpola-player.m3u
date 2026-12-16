@@ -226,3 +226,5 @@ https://hls.botflix.tv/tv/index.m3u8
 https://pistream.ddns.net/hls/stream.m3u8
 #EXTINF:-1, Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1, Kuriakos Kids
+https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
